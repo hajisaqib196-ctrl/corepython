@@ -1,0 +1,17 @@
+# set
+st ={'wasiq','saqib','abdaul','hanaan'}
+print(st)
+st.add('saqib')
+st.remove('saqib')
+
+# dictionary
+dt={
+    'name' : 'wasiq',
+    'roll-no': 21
+}
+
+
+dt["name"]) = 'wasiq'
+ a = 'wasiq'
+print(a)
+
