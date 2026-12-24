@@ -501,6 +501,43 @@ sp_lock	Displays: information about locks.
 sp_rename 'employe','employee'
 select * from employee
 
+sp_columns 'employee'
+
+sp_helpconstraint 'employee'
+
+sp_depends 'employee'
+
+sp_fkeys 'employee'
+
+sp_pkeys 'department'
+
+---server realted stored procedures:
+
+sp_helpserver
+
+sp_monitor
+
+sp_helptext 'getemployebyid'
+
+/*
+
+ create table student(
+ id int primary key,
+ name varchar(29) not null,
+ age int check(age>20),
+ email varchar(30) unique,
+ )
+
+ alter table student
+ drop column id
+
+ alter table student
+ drop constraint PK__student__3213E83F92D6D377---(its adress in the database)-----ist we have to delete constraint as everything is stored in the database as an object..
+
+
+ select * from student
+
+ select * from student
 
 
 
