@@ -539,6 +539,57 @@ sp_helptext 'getemployebyid'
 
  select * from student
 
+ /*
+ 
+
+----Trigger:A Trigger in SQL is a special type of stored procedure that automatically executes or fires
+when a specific event occurs in a database table.
+---mostly used with DML...
+
+select * from employee
+
+insert into employee(emplid,emplname,salary,age,deptid)
+  values(23,'haji',39999,21,2)
+
+  1.create trigger insrt_std
+  on employee
+  after insert
+  as begin
+  print('insertion succesful')
+  end
+
+  2.create trigger del_row
+  on employee
+  after delete
+  as begin
+  print('deletion succesful')
+  end
+
+  delete from employee
+  where emplid=23
+
+  3.create trigger insrt_empl
+  on employee
+  after update
+  as begin
+  print('updation succesful')
+  end
+
+  update employee
+  set emplname='islam'
+  where emplid=22
+
+  --sp_rename 'insrt_empl','insert_upd'
+
+  --drop trigger insert_upd
+
+
+
+
+
+
+
+
 
 
 
