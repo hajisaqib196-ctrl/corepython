@@ -1,0 +1,1 @@
+----this is the 2nd file of SQL,starting from the Foreign key part concept
