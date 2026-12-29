@@ -626,7 +626,9 @@ START TRANSACTION:	Starts a transaction.
 
 COMMIT:	Saves all changes permanently.
 
-ROLLBACK:	Cancels the changes.
+SAVEPOINT:	Creates a point to return to.
+
+ROLLBACK:	Cancels the changes.--e.g below
 begin transaction
 update account
 set balance= balance+400 
@@ -634,7 +636,6 @@ where tranId=1
 rollback
 select * from account
 
-SAVEPOINT:	Creates a point to return to.
 
 
 
