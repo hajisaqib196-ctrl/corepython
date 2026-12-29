@@ -583,6 +583,59 @@ insert into employee(emplid,emplname,salary,age,deptid)
 
   --drop trigger insert_upd
 
+  /*
+  select * from employee
+  update employee
+  set emplname='mahachev'
+  where emplid=23
+
+
+  --A transaction in SQL means performing a group of SQL operations together as one task.
+
+---In simple words, a transaction makes sure that all operations are completed successfully, or all are cancelled.
+
+create table account
+(
+tranId int,
+name varchar(30),
+balance int
+
+)
+insert into account values(1,'saqib',2000),(2,'suhail',3000)
+
+
+select * from account
+
+begin transaction
+begin try
+update account set balance = balance-500 where tranId=1
+--
+--
+--
+--
+update account set balance = balance+500 where tranId=2
+commit---allow permamant change
+end try
+begin catch
+rollback----if anything goes wrong,then roll back
+end catch
+
+---Important Transaction Commands:
+
+START TRANSACTION:	Starts a transaction.
+
+COMMIT:	Saves all changes permanently.
+
+ROLLBACK:	Cancels the changes.
+begin transaction
+update account
+set balance= balance+400 
+where tranId=1
+rollback
+select * from account
+
+SAVEPOINT:	Creates a point to return to.
+
 
 
 
